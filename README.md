@@ -1,29 +1,44 @@
-🛒 E-commerce Sales analysis (2023-2025)
-📌 Project Overview
-This repository contains a comprehensive E-commerce Sales Analysis project focused on uncovering growth trends, inventory health, and customer behavior. Using a dataset of over ₹21.75 Lakhs in total sales, I transformed raw transactional data into an interactive decision-making tool.
-🚀 Key Features
-Multi-Channel Tracking: Analysis of sales across different Store IDs (STORE1 to STORE20).
-Inventory Optimization: Tracking "Top 5 Products" by stock levels to prevent stockouts.
-Customer Segmentation: Identifying high-value customers (CUST1219, CUST1084) contributing significantly to total revenue.
-Dynamic Visualizations: Interactive slicers for Category (Adult, Older, Youth) and Order Dates.
-📊 Business Insights (from Dashboard)
-Total Revenue: The store generated a Grand Total of ₹21,75,329.81 (p. 1).
-Top Category: The Youth category is the strongest performer with ₹7,99,818.77 in sales (p. 1).
-High-Performing Outlet: STORE17 leads in store revenue with ₹6,487.33 (p. 1).
-Inventory Leader: Badminton Racket Set holds the highest stock among top products with 358 units (p. 1).
-🛠️ Technical Stack
-Data Cleaning: Power Query (Removing nulls, formatting currency, and standardizing Store IDs).
-Analysis: Advanced Excel (XLOOKUP, Pivot Tables, Descriptive Statistics).
-Visualization:
-Donut Charts: For Product Stock distribution.
-3D Column Charts: For Category sales comparison.
-Line Graphs: For tracking customer revenue trends.
-📁 Repository Content
-File	Description
-Ecommerce_Sales_Data.xlsx	The main dataset with Power Query transformations and Dashboards.
-Analysis_Report.pdf	Detailed statistical breakdown of the 3-year sales period.
-/Screenshots	Visual previews of the Interactive Dashboard.
-📈 Future Enhancements
-Integration of SQL for larger dataset handling.
-Implementation of Python (Pandas/Matplotlib) for automated monthly reporting.
-RFM (Recency, Frequency, Monetary) analysis for deeper customer loyalty insights.
+# 🛒 E-commerce Sales Store Analysis (2023-2025)
+
+## 📌 Project Overview
+This repository contains a comprehensive, data-driven analysis of an **E-commerce Sales Store** spanning a three-year period (2023–2025). This project transforms raw transactional data into actionable business intelligence to optimize inventory and track regional store performance.
+
+---
+
+## 📊 Key Performance Indicators (KPIs)
+
+
+| Metric | Details | Value |
+| :--- | :--- | :--- |
+| **Total Revenue** | Grand Total Sales (2023-2025) | **₹21,75,329.81** |
+| **Top Category** | Highest Selling Segment | **Youth (₹7,99,818.77)** |
+| **Lead Store** | Highest Performing Location | **STORE17 (₹6,487.33)** |
+| **Top Product** | Highest Stock Availability | **Badminton Racket (358 Units)** |
+| **VIP Customer** | Highest Individual Revenue | **CUST1219 (₹19,766.00)** |
+
+---
+
+## 🛠️ Technical Stack & Skills
+*   **Data Transformation:** **Power Query** for cleaning, standardizing Store IDs, and handling missing values.
+*   **Advanced Formulas:** `XLOOKUP`, `SUMIF`, `INDEX/MATCH`, and `DATEDIF`.
+*   **Analysis:** Descriptive statistics (Mean, Median, Skewness) to understand sales distribution.
+*   **Visualization:** Interactive **Excel Dashboard** featuring:
+    *   3D Category Sales Column Charts
+    *   Donut Charts for Stock Distribution
+    *   Slicers for real-time data filtering (Category, Store ID, Date)
+
+---
+
+## 💎 Business Significance
+*   **Inventory Efficiency:** Identifies that the top 5 products (1,700+ units) drive the majority of stock movement.
+*   **Targeted Marketing:** The dominance of the **Youth category** suggests shifting marketing spend to youth-centric channels.
+*   **Customer Retention:** Identifies VIP shoppers (like **CUST1219**) for high-value loyalty programs.
+
+---
+
+## 📁 Repository Structure
+```text
+├── Data/                   # Raw & Cleaned Dataset (Excel/CSV)
+├── Dashboards/             # High-resolution screenshots of the dashboard
+├── Ecommerce_Analysis.xlsx # Main Project File with Pivot Tables & Charts
+└── README.md               # Project Documentation
